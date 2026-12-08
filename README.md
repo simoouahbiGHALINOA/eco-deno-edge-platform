@@ -1,5 +1,7 @@
-# Yuval Avidani
+# ECO-SYS Deno Edge Platform
 
-![ Yuval Avidani ](https://github.com/hoodini.png?size=200)
+**Domain:** Languages and application stacks
 
-GitHub profile: https://github.com/hoodini
+**Project concept:** Explore interoperable patterns and adapters across language, framework, and application toolchains.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
