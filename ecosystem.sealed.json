@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-deno-edge-platform",
+  "iv": "82AxuV5dl2NuFwQb",
+  "authTag": "tlniZgqVwcx762wKYsncPA",
+  "ciphertext": "23egFaTWfYwXcr_ikyx5dRP7sMdJacpJatzLKgogrOh9hzIbMBvdloLhTYJI4QAqawNRppGD_p0BBDmkztUfMoJgHHrWeA0ExA0-KQa7sS4mBQczSlRt_tYxWW7pJ2Rqa199VWG55ka1cvW_Qa9-0CWJojDVaiIBwDPcoRaBUmHT3yd_r4xTXGiwgwSkzvFL_qSOX_54DO493IKuunI_3iybL_ENteX6NnT_mQUnudBYikB_rf8y5q733ckYVopRVD_1sS7CMufur_eNW1B8NSsrTdrT3yzoajOA055zcL2nIDVnZ9uy551vMp7MaoTt89n0yXCvaX7STYMJt9okUoAXe1Bluk16qDx6nH1y2vyGAs-F7Vk0TWcsAIgD8vzp4IoU95EaZ6hSc1LtNH5kztsSv-wWkqwfSr6zuEI-ZmTFMiEjurHyLfaJsSRnlRh59dqOJa1pH5hAZItf-AGjqjioZUkRQRsW_OEM-l0hIfzv_jafJTzGkgTNR9DOjeo5vS8oqOAGqV4_3TGJft4J0ClByvT6YfBPPF1xpCpY12ikFp3FUWowhK2zj3T7Jio_sV9hCHUdbxrJd-0RkExOnPGdYwqL-UQNxqS6Tcc8zqu84ZHOoWnLbf6YUaZxWd9pc_ZLNdsMqiMYG4mITcBp_emShpVXuaomcoK5HrjHzOvUYDuKEhXg90DOQdlyAPypy719alQl5PkZIKruCv4x2YEJ0KTpn-P4jBhi4T6s-82jQ9vhLzmwjQ",
+  "encryptedAt": "2026-12-11T06:24:04.716Z"
+}
