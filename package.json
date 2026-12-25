@@ -1,5 +1,5 @@
 {
-  "name": "eco-deno-edge-platform",
+  "name": "@eco/deno-edge-platform",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
